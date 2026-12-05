@@ -1,0 +1,192 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* BOTONES DE NAVEGACIÓN */
+
+button {
+    color: #ffffff;
+    background: linear-gradient(135deg, #102c50, #07152c);
+
+    border: 1px solid #00cfff;
+    border-radius: 20px;
+
+    padding: 9px 18px;
+    margin-right: 15px;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 6px rgba(0, 195, 255, 0.6),
+        inset 0 0 6px rgba(0, 195, 255, 0.15);
+
+    transition: all 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+button:hover {
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #006eff,
+        #3820a0,
+        #8500d9
+    );
+
+    border-color: #d946ff;
+
+    box-shadow:
+        0 0 8px #00cfff,
+        0 0 15px #008cff,
+        0 0 22px #a000ff;
+
+    transform: translateY(-3px);
+}
+
+/* EFECTO AL PRESIONAR */
+
+button:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 5px #00cfff;
+}
+
+/* ACCESIBILIDAD */
+
+button:focus-visible {
+    outline: 2px solid #d946ff;
+    outline-offset: 4px;
+}
+
+
+
+
+/* nav {
+background: linear-gradient(to bottom, #ffffff, #006699);
+padding: 10px 15px;
+margin-bottom: 15px;
+border-radius: 15px;
+}
+nav ul {
+list-style: none;
+display: flex;
+gap: 15px;
+}
+nav a {
+color: #fffff;
+text-decoration: none;
+font-weight: bold;
+}
+Barra en los botones degradada
+*/ 
+
+.contenedor-flex {
+display: flex;
+gap: 20px;
+margin-bottom: 20px;
+}
+main {
+flex: 3;
+}
+aside {
+align-self: flex-start;
+flex: 1;
+background-color: #499ec0;
+padding: 20px;
+border-radius: 15px;
+}
+.box-1{
+width: 1000px;
+height: 850px;
+background: transparent;
+padding:30px;
+padding-left: 1px;
+}
+
+.box-2{
+width: 600px;
+height: 150px;
+background: rgb(91, 132, 165);
+padding:50px;
+margin: 20px;
+}
+.imagen-redondeada {
+  border-radius: 12px;
+  border: 3px solid #2563eb; 
+}
+
+.Moda_femenina {
+    padding-left:20px;
+    width: 235px;
+    height: 235px;       
+    object-fit: cover;   
+    transition: 0.3s;   
+}
+
+.Moda_femenina:hover {
+    scale: 1.05;         /* Efecto de zoom al pasar el cursor */
+}
+.Moda_masculina {
+    padding-left: 10px;   
+    width: 235px;
+    height: 235px;       
+    object-fit: cover;   
+    transition: 0.3s;   
+}
+
+.Moda_masculina:hover {
+    scale: 1.05;         /* Efecto de zoom al pasar el cursor */
+}
+.Calzado {
+    padding-left: 10px;   
+    width: 235px;
+    height: 235px;       
+    object-fit: cover;   
+    transition: 0.3s;   
+}
+
+.Calzado:hover {
+    scale: 1.05;         /* Efecto de zoom al pasar el cursor */
+}
+.Tecnologia {
+    padding-left: 10px;   
+    width: 235px;
+    height: 235px;       
+    object-fit: cover;   
+    transition: 0.3s;   
+}
+
+.Tecnologia:hover {
+    scale: 1.05;         /* Efecto de zoom al pasar el cursor */
+}
+
+.footer {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 30px;
+    overflow: hidden;
+}
+
+.footer img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
